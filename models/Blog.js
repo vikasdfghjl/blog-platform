@@ -15,6 +15,15 @@ const blogSchema = new mongoose.Schema(
         type: String,
         required: true
     },
+    category: {
+        type: String,
+        required: true,
+        default: "General"
+    },
+    likeCount: {
+        type: Number,
+        default: 0
+    }
 
 },
     {
